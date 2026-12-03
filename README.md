@@ -52,20 +52,48 @@ The full investigation report, including methodology, timeline, technical findin
 
 [Read the Full Investigation Report](report/SOC-Lab-05-Suspicious-PowerShell-Activity-Investigation.md)
 
-## Evidence
+## Evidence and Investigation Screenshots
 
-Screenshots documenting the investigation are available in the [`evidence/`](evidence/) directory.
+The following screenshots document the investigation, from Windows event collection to Wazuh detection and process analysis.
 
-The evidence includes:
+### 1. PowerShell Script Block Logging
 
-- Windows PowerShell Event ID 4104
-- Wazuh PowerShell detections
-- Script block details
-- MITRE ATT&CK classification
-- Sysmon process creation
-- Wazuh process creation alert
-- Parent-child process analysis
-- PowerShell detection overview
+![Windows PowerShell Event ID 4104](evidence/01-windows-powershell-4104-event.png)
+
+### 2. Wazuh PowerShell Detection
+
+![Wazuh PowerShell 4104 Alert](evidence/02-wazuh-powershell-4104-alert.png)
+
+![Wazuh Script Block Details](evidence/03-wazuh-scriptblock-details.png)
+
+![MITRE Process Discovery Classification](evidence/04-wazuh-mitre-process-discovery.png)
+
+### 3. Controlled PowerShell Test
+
+![Windows Controlled Test Output](evidence/05-windows-controlled-test-output.png)
+
+### 4. Sysmon Process Creation
+
+![Sysmon Process Creation Event](evidence/06-sysmon-process-creation-event.png)
+
+![Wazuh Process Creation Alert](evidence/07-wazuh-process-creation-alert.png)
+
+![Wazuh Parent Child Process Details](evidence/08-wazuh-process-parent-child-details.png)
+
+### 5. Parent Process Investigation
+
+![Sysmon Parent Process Creation](evidence/09-sysmon-parent-process-creation.png)
+
+### 6. Wazuh Detection Correlation
+
+![Wazuh PowerShell Detection Overview](evidence/10-wazuh-powershell-detection-overview.png)
+
+![Wazuh Script Block Command Correlation](evidence/11-wazuh-scriptblock-command-correlation.png)
+
+![Wazuh Event 4104 Details](evidence/12A-wazuh-event-4104-details.png)
+
+![Wazuh Event Detection Classification](evidence/12B-wazuh-event-detection-classification.png)
+
 
 ## Conclusion
 
